@@ -11,6 +11,7 @@
 * Pennsylvanian - (Tester/Contributor) (INSERT WORK DONE HERE)
 * The Janitor - (Tester/Contributor) Idea Balance, Additional Starter Idea Groups, African Formables
 * Kars (Tester)
+* Athenian Goddess (Artist)
 
 **Contributors:** (Not Official Developers. can be current, or past. Some work closely with the team, some are one time deals.)
 
