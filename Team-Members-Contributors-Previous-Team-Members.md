@@ -1,4 +1,4 @@
-Current Team Members:
+**Current Team Members:**
 
 * Count Flandy - (Lead)
 * Genomega - (Senior Developer)
@@ -12,7 +12,7 @@ Current Team Members:
 * The Janitor - (Tester/Contributor) Idea Balance, Additional Starter Idea Groups, African Formables
 * Kars (Tester)
 
-Contributors: (Not Official Developers. can be current, or past. Some work closely with the team, some are one time deals.)
+**Contributors:** (Not Official Developers. can be current, or past. Some work closely with the team, some are one time deals.)
 
 * Theolla - The Golden Bull Coin https://steamcommunity.com/sharedfiles/filedetails/?id=1935354673
 * Comrade Nicky - Mod Coop Wiki entries, Testing, France & England Startup Screens
@@ -24,7 +24,7 @@ Contributors: (Not Official Developers. can be current, or past. Some work close
 
 
 
-Previous Team Members:
+**Previous Team Members:**
 
 * DanJonMin - Founder, (Currently helps Advise us)
 * M654 - Co-Lead, Scandanavian Flavor, Hanseatic Leagues
