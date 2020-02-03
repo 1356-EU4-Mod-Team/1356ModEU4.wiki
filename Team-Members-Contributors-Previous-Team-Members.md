@@ -26,15 +26,16 @@ Contributors: (Not Official Developers. can be current, or past. Some work close
 
 Previous Team Members:
 
-* DanJonMin - Founder
+* DanJonMin - Founder, (Currently helps Advise us)
+* M654 - Co-Lead, Scandanavian Flavor, Hanseatic Leagues
+* Stuvi - Historian, Compatibility Tester
+* Victoria - Scripter (Missions/Events/Flavor)
+
 
 *(Below are entries for unknown names of the original mod team, I'd like to be able to have their names if possible.)*
 
 * J4freeman - Events (Southeast Asia/Malaysia Flavor. Both Previous Team and Current.) 
 * ????
 * ????
-* M654 - Co-Lead, Scandanavian Flavor, Hanseatic Leagues
-* Stuvi - Historian, Compatibility Tester
-* Victoria - Scripter (Missions/Events/Flavor)
 
 
